@@ -1,0 +1,10 @@
+setting,dispersion,fold_change,mean_count,replicates_for_80pct_power_alpha_0.001
+cell lines,0.02,1.5,100,7
+cell lines,0.02,2.0,100,2
+cell lines,0.02,4.0,100,2
+inbred mice,0.1,1.5,100,23
+inbred mice,0.1,2.0,100,8
+inbred mice,0.1,4.0,100,2
+human tissue,0.4,1.5,100,>40
+human tissue,0.4,2.0,100,29
+human tissue,0.4,4.0,100,8
